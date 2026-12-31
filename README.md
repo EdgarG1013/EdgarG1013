@@ -175,7 +175,25 @@ Además, cuento con experiencia como **Scrum Master** liderando equipos ágiles,
         <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB"/>
         <img src="https://img.shields.io/badge/postgresql-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white"/>
         <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white"/>
-    </td> 
+    </td>
+    <td align="center" width="50%">
+        <a href="https://anilez.site" target="_blank" rel="noopener noreferrer">
+            <img src="/img/ANILEZ.png" 
+                 width="100%" 
+                 style="border-radius: 8px;" 
+                 alt="Tempest-Tura"/>
+        </a>
+        <br/><br/>
+        <a href="https://anilez.site" target="_blank" rel="noopener noreferrer">
+            <b>ANILEZ</b>
+        </a>
+        <br/>
+        <sub>Una plataforma web enfocada en la organización y administración personal de anime y manga</sub>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB"/>
+        <img src="https://img.shields.io/badge/postgresql-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Nest.js-ef4444?style=for-the-badge&amp;logo=nestjs&amp;logoColor=white" alt="Nest.js" />
+    </td>
   </tr>
 
 </table>
