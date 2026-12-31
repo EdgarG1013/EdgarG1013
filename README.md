@@ -119,15 +119,15 @@ Además, cuento con experiencia como **Scrum Master** liderando equipos ágiles,
 <table>
   <tr>
     <td align="center" width="50%">
-        <a href="https://desarrollo-software-1.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <a href="https://faro-visor-buenaventura.vercel.app/" target="_blank" rel="noopener noreferrer">
             <img src="/img/Buenaventura-reportes.png" 
                  width="100%" 
                  style="border-radius: 8px;" 
                  alt="Sistema de Seguimiento Ciudadano de Buenaventura"/>
         </a>
         <br/><br/>
-        <a href="https://desarrollo-software-1.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <b>Sistema de Seguimiento Ciudadano de Buenaventura</b>
+        <a href="https://faro-visor-buenaventura.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <b>Faro-Visor Buenaventura</b>
         </a>
         <br/>
         <sub>Una plataforma moderna y completamente funcional que permite a los ciudadanos reportar problemas urbanos (luminarias, vías, recolección de residuos, agua potable, inseguridad) con seguimiento en tiempo real, y facilita a las entidades responsables su gestión, atención y resolución</sub>
